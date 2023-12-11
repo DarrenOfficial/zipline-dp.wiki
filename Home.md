@@ -1,7 +1,7 @@
 ![hero-img_waves](https://github.com/DarrenOfficial/zipline-dp/assets/55406094/2452434c-5e65-425c-b6b7-6a3933fa8b05)
 # Read me
 
-This note is intended for maintainer of nord.dpaste.org / dpaste at is core is still a Pastebin, nord.dpaste.org is a file sharing / image uploader based on [Zipline](https://zipline.diced.sh/). [dpaste.org](https://dpaste.org) is public, anyone can use. [nord.dpaste.org](https://nord.dpaste.org) is private invite only file sharing.
+This note is intended for maintainer of nord.dpaste.org / dpaste at is core is still a Pastebin, nord.dpaste.org is a file sharing / image uploader based on [Zipline](https://zipline.diced.sh/). [dpaste.org](https://dpaste.org) is public, anyone can use. [lore.dpaste.org](https://nord.dpaste.org) is private invite only file sharing.
 
 
 ## Getting Started
